@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sibghatullahniazi28-blip.github.io/Personal-portfolio/sitemap.xml
