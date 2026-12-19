@@ -380,7 +380,9 @@ body.lang-ps .tl-tag{font-size:14.5px}
 .edu-fields{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:18px}
 @media(max-width:760px){.edu-fields{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.edu-fields{grid-template-columns:1fr}}
-.edu-field{background:var(--surface2);border:1px dashed var(--line);border-radius:14px;padding:15px 17px}
+.edu-field{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:15px 17px}
+@media(min-width:761px){.edu-fields>.edu-field:last-child{grid-column:2}}
+@media(max-width:760px) and (min-width:481px){.edu-fields>.edu-field:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - 6.5px)}}
 .edu-field small{display:block;color:var(--blue-text);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.07em}
 body.lang-ps .edu-field small{text-transform:none;letter-spacing:0;font-size:14px}
 .edu-field b{display:block;margin-top:5px;font-size:15.5px}
@@ -1071,12 +1073,13 @@ developer.<span class="tok-f">build</span>(); <span class="tok-p">// every day</
             <li data-i18n="edu_focus5">Systems Analysis</li>
           </ul>
           <div class="edu-fields">
-            <div class="edu-field"><span class="edu-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3 2.5 8h19L12 3Z"/></svg></span><div><small data-i18n="edu_f_uni">University Name</small><b data-i18n="edu_v_uni">[ Add university name ]</b></div></div>
+            <div class="edu-field"><span class="edu-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3 2.5 8h19L12 3Z"/></svg></span><div><small data-i18n="edu_f_uni">University Name</small><b data-i18n="edu_v_uni">Uruzgan University</b></div></div>
             <div class="edu-field"><span class="edu-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2 9l10 5 10-5-10-5Z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5M22 9v5"/></svg></span><div><small data-i18n="edu_f_faculty">Faculty</small><b data-i18n="edu_v_faculty">Computer Science</b></div></div>
             <div class="edu-field"><span class="edu-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.5 7.5 10.5 15M15.5 7.5 13.5 15M9 6h6"/></svg></span><div><small data-i18n="edu_f_dept">Department</small><b data-i18n="edu_v_dept">Information Systems</b></div></div>
-            <div class="edu-field"><span class="edu-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-3-2.2L13 21l-3-2.2L7 21l-3-2.2V4a1 1 0 0 1 1-1Z" transform="translate(1 0)"/><path d="M9 8h6M9 12h6"/></svg></span><div><small data-i18n="edu_f_degree">Degree Program</small><b data-i18n="edu_v_degree">[ Add degree program ]</b></div></div>
-            <div class="edu-field"><span class="edu-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span><div><small data-i18n="edu_f_sem">Current Academic Semester</small><b data-i18n="edu_v_sem">[ Add current semester ]</b></div></div>
-            <div class="edu-field"><span class="edu-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><small data-i18n="edu_f_period">Study Period</small><b data-i18n="edu_v_period">[ Add start year — present ]</b></div></div>
+            <div class="edu-field"><span class="edu-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-3-2.2L13 21l-3-2.2L7 21l-3-2.2V4a1 1 0 0 1 1-1Z" transform="translate(1 0)"/><path d="M9 8h6M9 12h6"/></svg></span><div><small data-i18n="edu_f_degree">Degree Program</small><b data-i18n="edu_v_degree">Bachelor of Information Systems</b></div></div>
+            <div class="edu-field"><span class="edu-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span><div><small data-i18n="edu_f_sem">Current Academic Semester</small><b data-i18n="edu_v_sem">6th Semester</b></div></div>
+            <div class="edu-field"><span class="edu-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><small data-i18n="edu_f_period">Study Period</small><b data-i18n="edu_v_period">1402 – Present (Solar Hijri Calendar)</b></div></div>
+            <div class="edu-field"><span class="edu-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.6 14-1.6 7 5-2.8 5 2.8-1.6-7"/></svg></span><div><small data-i18n="edu_f_grad">Expected Graduation Year</small><b data-i18n="edu_v_grad">1406 (Solar Hijri Calendar)</b></div></div>
           </div>
         </article>
       </div>
@@ -1423,9 +1426,10 @@ en:{
   edu_tag:"CURRENT STUDIES",edu_degree_title:"Computer Science — Information Systems",
   edu_desc:"A degree path covering programming, databases, operating systems, networks and systems analysis — the theoretical backbone behind my development work.",
   edu_focus1:"Programming",edu_focus2:"Databases",edu_focus3:"Operating Systems",edu_focus4:"Networks",edu_focus5:"Systems Analysis",
-  edu_f_uni:"University Name",edu_v_uni:"[ Add university name ]",edu_f_faculty:"Faculty",edu_v_faculty:"Computer Science",
-  edu_f_dept:"Department",edu_v_dept:"Information Systems",edu_f_degree:"Degree Program",edu_v_degree:"[ Add degree program ]",
-  edu_f_sem:"Current Academic Semester",edu_v_sem:"[ Add current semester ]",edu_f_period:"Study Period",edu_v_period:"[ Add start year — present ]",
+  edu_f_uni:"University Name",edu_v_uni:"Uruzgan University",edu_f_faculty:"Faculty",edu_v_faculty:"Computer Science",
+  edu_f_dept:"Department",edu_v_dept:"Information Systems",edu_f_degree:"Degree Program",edu_v_degree:"Bachelor of Information Systems",
+  edu_f_sem:"Current Academic Semester",edu_v_sem:"6th Semester",edu_f_period:"Study Period",edu_v_period:"1402 – Present (Solar Hijri Calendar)",
+  edu_f_grad:"Expected Graduation Year",edu_v_grad:"1406 (Solar Hijri Calendar)",
   nav_certificates:"Certificates",
   exp_kicker:"05 · EXPERIENCE & DEVELOPMENT JOURNEY",exp_title:'My Learning <span class="grad-text">Journey</span>',
   exp_lead:"My journey of learning, practicing, and growing in the world of technology.",
@@ -1545,9 +1549,10 @@ ps:{
   edu_tag:"اوسنۍ زده کړې",edu_degree_title:"کمپیوټر ساینس — معلوماتي سیسټمونه",
   edu_desc:"د زده کړې لاره چې پروګرامینګ، ډیټابېسونه، عملیاتي سیسټمونه، شبکې او د سیسټمونو شننه پکې شامله ده — زما د ډیولپمنټ کار تر شا نظري بنسټ.",
   edu_focus1:"پروګرامینګ",edu_focus2:"ډیټابېسونه",edu_focus3:"عملیاتي سیسټمونه",edu_focus4:"شبکې",edu_focus5:"د سیسټمونو شننه",
-  edu_f_uni:"د پوهنتون نوم",edu_v_uni:"[ د پوهنتون نوم ولیکئ ]",edu_f_faculty:"پوهنځی",edu_v_faculty:"کمپیوټر ساینس",
-  edu_f_dept:"څانګه",edu_v_dept:"معلوماتي سیسټمونه",edu_f_degree:"د درجې پروګرام",edu_v_degree:"[ د درجې پروګرام ولیکئ ]",
-  edu_f_sem:"اوسنی علمي سمسټر",edu_v_sem:"[ اوسنی سمسټر ولیکئ ]",edu_f_period:"د زده کړې موده",edu_v_period:"[ د پیل کال — تر اوسه ]",
+  edu_f_uni:"د پوهنتون نوم",edu_v_uni:"د اروزګان پوهنتون",edu_f_faculty:"پوهنځی",edu_v_faculty:"د کمپیوټر ساینس پوهنځی",
+  edu_f_dept:"څانګه",edu_v_dept:"د معلوماتي سیسټمونو ډیپارټمنټ",edu_f_degree:"د درجې پروګرام",edu_v_degree:"د معلوماتي سیسټمونو لیسانس",
+  edu_f_sem:"اوسنی علمي سمسټر",edu_v_sem:"شپږم سمستر",edu_f_period:"د زده کړې موده",edu_v_period:"۱۴۰۲ – تر اوسه (لمریز هجري)",
+  edu_f_grad:"د فراغت اټکلي کال",edu_v_grad:"۱۴۰۶ (لمریز هجري)",
   nav_certificates:"سندونه",
   exp_kicker:"۰۵ · تجربه او د پراختیا سفر",exp_title:'زما د زده کړې <span class="grad-text">سفر</span>',
   exp_lead:"زما د زده کړې، تمرین او په ټیکنالوژۍ نړۍ کې د ودې سفر.",
@@ -2876,8 +2881,11 @@ function downloadCV(){
     "لینکس او د سیسټم اداره، سایبر امنیت او مصنوعي ځیرکتیا (شخصي او علمي زده کړه)","",
     "سندونه","[ د کورسونو له بشپړېدو سره به اضافه شي ]","",
     "بلاګ","د ټیکنالوژۍ زده کړیزې مقالې په انګلیسي او پښتو کې (د پورټفولیو بلاګ)","",
-    "زده کړې","کمپیوټر ساینس — معلوماتي سیسټمونه",
-    "پوهنتون: [ ولیکئ ]  درجه: [ ولیکئ ]  سمسټر: [ ولیکئ ]  موده: [ ولیکئ ]","",
+    "زده کړې","د معلوماتي سیسټمونو لیسانس — د اروزګان پوهنتون",
+    "د کمپیوټر ساینس پوهنځی، د معلوماتي سیسټمونو ډیپارټمنټ",
+    "اوسنی سمستر: شپږم سمستر",
+    "د زده کړې موده: ۱۴۰۲ – تر اوسه (لمریز هجري)",
+    "د فراغت اټکلي کال: ۱۴۰۶ (لمریز هجري)","",
     "ژبې","پښتو، انګلیسي"
   ] : [
     "SIBGHATULLAH NIAZI","Full-Stack Developer",
@@ -2907,8 +2915,11 @@ function downloadCV(){
     "Cybersecurity and Artificial Intelligence (personal & academic learning)","",
     "CERTIFICATES","[ added as courses are completed ]","",
     "BLOG","Technology learning articles in English and Pashto (portfolio blog)","",
-    "EDUCATION","Computer Science — Information Systems",
-    "University: [ add ]  Degree: [ add ]  Semester: [ add ]  Period: [ add ]","",
+    "EDUCATION","Bachelor of Information Systems — Uruzgan University",
+    "Faculty of Computer Science, Department of Information Systems",
+    "Current Semester: 6th Semester",
+    "Study Period: 1402 – Present (Solar Hijri Calendar)",
+    "Expected Graduation Year: 1406 (Solar Hijri Calendar)","",
     "LANGUAGES","Pashto, English"
   ];
   var blob = new Blob(["\ufeff" + lines.join("\n")], {type:"text/plain;charset=utf-8"});
